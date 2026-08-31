@@ -6,4 +6,6 @@ Este es el taller de diagramas de clases
 
 | código | Nombre |
 |--------|--------|
-|2220241042 | Carlos Montoya |
+|2220241041 | Carlos Montoya |
+|2220241065 | Jaider Macana|
+|2220241062 | David Arredondo|
