@@ -2,7 +2,7 @@
 
 Este es el taller de diagramas de clases
 
-##Integrantes
+# Integrantes
 
 | código | Nombre |
 |--------|--------|
