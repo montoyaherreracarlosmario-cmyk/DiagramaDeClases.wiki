@@ -1,4 +1,4 @@
 [Diagrama Robot](Robot)
 
 
-[Diagrama Tienda Online](Tienda Online)
+[Diagrama Tienda Online](Tienda)
